@@ -1,0 +1,33 @@
+name: Relatar um problema
+description: Descreva um erro reproduzível sem anexar chaves, vídeos privados ou dados pessoais.
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: O que aconteceu?
+      description: Inclua a mensagem de erro sem tokens, caminhos pessoais ou dados de conta.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Como reproduzir
+      placeholder: Passos mínimos e seguros para reproduzir o problema.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Sistema e versões
+      placeholder: Windows/macOS/Linux, Python e versão do repositório
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacidade
+      options:
+        - label: Removi credenciais, informações pessoais e mídia privada do relato.
+          required: true

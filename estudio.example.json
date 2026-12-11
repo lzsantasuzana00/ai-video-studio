@@ -1,0 +1,12 @@
+{
+  "perfil": "@seu_perfil",
+  "serie": "Nome da série",
+  "nicho": "Descreva o tema do canal",
+  "estilo": "Descreva visual, narrativa e câmera",
+  "referencias": [],
+  "vozes": {},
+  "estilos_voz": {},
+  "cores_legenda": {},
+  "horarios": ["12:00", "19:00"],
+  "episodios": {}
+}

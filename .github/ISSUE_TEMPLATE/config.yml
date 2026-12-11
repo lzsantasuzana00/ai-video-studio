@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Aviso de segurança
+    url: https://github.com/lzsantasuzana00/ai-video-studio/security/advisories/new
+    about: Use o canal privado de segurança, se estiver habilitado.

@@ -1,0 +1,8 @@
+{"ep":"q01","parte":1,"cenario":"quarto","contato":"Mãe","visual":"desenho_contorno",
+ "elenco":{"voce":{"voz":"Fenrir"},"irma":{"tipo":"menina","voz":"Kore","cor":"#f8d84a"},"mae":{"tipo":"mae","voz":"Aoede","cor":"#ffb260","fora":true}},
+ "inicio":{"voce":"cama_sentado","irma":"centro"},
+ "roteiro":[{"quem":"mae","acao":"bate_na_porta"},{"quem":"irma","acao":"assusta","fala":"Quem é? A mãe saiu faz uma hora!"},
+  {"quem":"voce","acao":"le_mensagem","msg":"Tô presa no trânsito. Não abre pra ninguém.","fala":"A mãe tá no trânsito..."},
+  {"quem":"mae","fala":"Filha, abre. Esqueci a chave."},{"quem":"irma","acao":"anda_ate","alvo":"porta"},{"quem":"voce","acao":"levanta","fala":"Não! Não abre!"},
+  {"quem":"irma","acao":"tranca_porta"},{"quem":"irma","acao":"anda_ate","alvo":"janela"},{"quem":"irma","acao":"fecha_janela"},{"pausa":1}],
+ "final":{"a":["🚪","ABRIR","A PORTA"],"b":["📞","LIGAR PRA","MÃE"]}}

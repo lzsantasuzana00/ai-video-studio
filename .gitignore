@@ -1,0 +1,33 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated studio projects and media
+estudio.json
+roteiros/
+falas/
+audio/
+videos/
+capas/
+pesquisa/
+referencias/
+
+# Local render artifacts
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.log

@@ -1,0 +1,6 @@
+{"ep":"s01","parte":1,"cenario":"sala","contato":"Vizinho","visual":"lowpoly_claro",
+ "elenco":{"voce":{"voz":"Fenrir"},"avo":{"tipo":"idoso","voz":"Charon","cor":"#f8d84a"},"bicho":{"tipo":"bicho","voz":"Algenib","cor":"#ff6b6b","fora":true}},
+ "inicio":{"voce":"voce","avo":"sofa_sentado"},
+ "roteiro":[{"quem":"bicho","acao":"pancada"},{"quem":"avo","acao":"levanta","fala":"Desliga a TV. Agora."},{"quem":"avo","acao":"anda_ate","alvo":"janela"},
+  {"quem":"avo","acao":"aponta","alvo":"janela","fala":"Tem alguma coisa no quintal."},{"quem":"bicho","acao":"entra","alvo":"centro"},{"quem":"voce","acao":"assusta","fala":"VÔ!"},{"pausa":1}],
+ "final":{"a":["🏃","CORRER","PRO QUARTO"],"b":["🔦","ACENDER","A LUZ"]}}

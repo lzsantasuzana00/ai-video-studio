@@ -1,0 +1,11 @@
+{"ep":"c01","visual":"manequim_sol","narrador":{"voz":"Puck"},
+ "bonecos":{"voce":{"camisa":"#4d6b3a","pos":[0,-2]},"banco":{"camisa":"#c2413a","pos":[2.4,-3.2],"ry":-0.6}},
+ "passos":[
+  {"cena":"arena","foco":"voce","plano":"medio","fala":"Você quer *pagar a fatura*. Mas o dinheiro não dá.","reacao":"ÓH NÃO!","acoes":[{"tipo":"assusta","boneco":"voce"}]},
+  {"fala":"Então você paga *só o mínimo*. Problema resolvido!","acoes":[{"tipo":"feliz","boneco":"voce"}]},
+  {"plano":"geral","fala":"Esse é o... *rotativo*.","acoes":[{"tipo":"aponta","boneco":"banco"}]},
+  {"foco":"voce","plano":"medio","fala":"Mas no mês seguinte a fatura vem *maior*, com juros em cima de juros.","desgraca":"esmagado","vitima":"voce","bordao":"E lá se vai o seu salário."},
+  {"fala":"Então você *parcela a fatura* pra respirar.","acoes":[{"tipo":"anda","boneco":"voce","para":[1.2,-2.4]}]},
+  {"fala":"Mas continua usando o cartão como se nada tivesse acontecido.","desgraca":"buraco","vitima":"voce","bordao":"E lá se vai o seu nome."},
+  {"plano":"geral","fala":"O certo: evitar o rotativo, conversar com o banco e *cortar o cartão* até quitar.","acoes":[{"tipo":"feliz","boneco":"voce"}]},
+  {"fala":"Parabéns: você descobriu o *juro composto*... do lado errado. Comenta qual eu explico no próximo!"}]}
